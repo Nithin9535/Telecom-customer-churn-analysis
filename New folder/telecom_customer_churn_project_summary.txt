@@ -1,0 +1,38 @@
+TELECOM CUSTOMER CHURN ANALYSIS
+
+
+Project Overview:
+
+This project analyzes telecom customer data to identify customer churn patterns, understand the reasons behind customer cancellations, and measure revenue at risk.
+
+The goal is to help businesses improve customer retention and make data-driven decisions.
+
+
+Tools and Technologies Used:
+
+1. Microsoft Excel – Data cleaning and preprocessing.
+2. MySQL – Data validation, SQL queries, and data analysis.
+3. Power BI – Interactive dashboards and data visualization.
+
+
+Key Project Findings:
+
+1. Total customers analyzed: 7,043.
+2. Churned customers: 1,869.
+3. Retained customers: 5,174.
+4. Overall churn rate: 26.54%.
+5. Retention rate: 73.46%.
+6. Average monthly charges: 64.76.
+7. Average customer tenure: 32.37 months.
+
+Business Recommendations:
+
+1. Encourage month-to-month customers to move to long-term contracts.
+2. Provide better onboarding support to new customers.
+3. Improve technical support services.
+4. Offer personalized retention plans to high-risk customers.
+5. Monitor payment methods associated with higher churn.
+
+Project Outcome:
+
+Developed an end-to-end customer churn analysis solution using Excel, MySQL, and Power BI. Created interactive dashboards to identify churn patterns, customer risk segments, and revenue exposure.s
